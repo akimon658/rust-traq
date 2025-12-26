@@ -254,7 +254,7 @@ pub async fn delete_webhook_message(
     let p_path_message_id = message_id;
 
     let uri_str = format!(
-        "{}/webhooks/:webhookID/messages/:messageID",
+        "{}/webhooks/{webhookId}/messages/{messageId}",
         configuration.base_path,
         webhookId = crate::apis::urlencode(p_path_webhook_id),
         messageId = crate::apis::urlencode(p_path_message_id)
