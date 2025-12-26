@@ -9,8 +9,8 @@ Name | Type | Description | Notes
 **description** | **String** | 説明 | 
 **developer_id** | [**uuid::Uuid**](uuid::Uuid.md) | BOT開発者UUID | 
 **subscribe_events** | **Vec<String>** | BOTが購読しているイベントの配列 | 
-**mode** | [**crate::models::BotMode**](BotMode.md) |  | 
-**state** | [**crate::models::BotState**](BotState.md) |  | 
+**mode** | [**models::BotMode**](BotMode.md) |  | 
+**state** | [**models::BotState**](BotState.md) |  | 
 **created_at** | **String** | 作成日時 | 
 **updated_at** | **String** | 更新日時 | 
 

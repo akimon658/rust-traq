@@ -7,7 +7,7 @@ Name | Type | Description | Notes
 **bot_id** | [**uuid::Uuid**](uuid::Uuid.md) | BOT UUID | 
 **request_id** | [**uuid::Uuid**](uuid::Uuid.md) | リクエストUUID | 
 **event** | **String** | イベントタイプ | 
-**result** | Option<[**crate::models::BotEventResult**](BotEventResult.md)> |  | [optional]
+**result** | Option<[**models::BotEventResult**](BotEventResult.md)> |  | [optional]
 **code** | **i32** | ステータスコード | 
 **datetime** | **String** | イベント日時 | 
 

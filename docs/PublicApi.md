@@ -41,7 +41,7 @@ Name | Type | Description  | Required | Notes
 
 ## get_server_version
 
-> crate::models::Version get_server_version()
+> models::Version get_server_version()
 バージョンを取得
 
 サーバーバージョン及びサーバーフラグ情報を取得します。
@@ -52,7 +52,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**crate::models::Version**](Version.md)
+[**models::Version**](Version.md)
 
 ### Authorization
 

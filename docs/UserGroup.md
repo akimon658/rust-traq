@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **description** | **String** | グループ説明 | 
 **r#type** | **String** | グループタイプ | 
 **icon** | [**uuid::Uuid**](uuid::Uuid.md) | グループアイコンUUID | 
-**members** | [**Vec<crate::models::UserGroupMember>**](UserGroupMember.md) | グループメンバーの配列 | 
+**members** | [**Vec<models::UserGroupMember>**](UserGroupMember.md) | グループメンバーの配列 | 
 **created_at** | **String** | 作成日時 | 
 **updated_at** | **String** | 更新日時 | 
 **admins** | [**Vec<uuid::Uuid>**](uuid::Uuid.md) | グループ管理者のUUIDの配列 | 

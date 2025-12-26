@@ -11,8 +11,8 @@ Name | Type | Description | Notes
 **md5** | **String** | MD5ハッシュ | 
 **is_animated_image** | **bool** | アニメーション画像かどうか | 
 **created_at** | **String** | アップロード日時 | 
-**thumbnails** | [**Vec<crate::models::ThumbnailInfo>**](ThumbnailInfo.md) |  | 
-**thumbnail** | Option<[**crate::models::FileInfoThumbnail**](FileInfo_thumbnail.md)> |  | 
+**thumbnails** | [**Vec<models::ThumbnailInfo>**](ThumbnailInfo.md) |  | 
+**thumbnail** | Option<[**models::FileInfoThumbnail**](FileInfo_thumbnail.md)> |  | 
 **channel_id** | Option<[**uuid::Uuid**](uuid::Uuid.md)> | 属しているチャンネルUUID | 
 **uploader_id** | Option<[**uuid::Uuid**](uuid::Uuid.md)> | アップロード者UUID | 
 
