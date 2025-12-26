@@ -510,14 +510,14 @@ pub async fn get_o_auth2_authorize(
 pub async fn post_o_auth2_authorize(
     configuration: &configuration::Configuration,
     client_id: &str,
-    response_type: Option<models::models::OAuth2ResponseType>,
+    response_type: Option<crate::models::OAuth2ResponseType>,
     redirect_uri: Option<&str>,
     scope: Option<&str>,
     state: Option<&str>,
     code_challenge: Option<&str>,
     code_challenge_method: Option<&str>,
     nonce: Option<&str>,
-    prompt: Option<models::models::OAuth2Prompt>,
+    prompt: Option<crate::models::OAuth2Prompt>,
 ) -> Result<(), Error<PostOAuth2AuthorizeError>> {
     // add a prefix to parameters to efficiently prevent name collisions
     let p_form_client_id = client_id;
